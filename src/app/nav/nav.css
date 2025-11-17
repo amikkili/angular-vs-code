@@ -1,0 +1,8 @@
+.nav-bar {
+  background: lch(39.21% 60.93 351.91);
+  color: hwb(256 18% 22%);
+  font-size: 14px;
+  padding: 5px 0;
+}
+.navbar-brand img { height: 50px; }
+

@@ -1,0 +1,75 @@
+[debug] [2025-11-16T01:44:36.973Z] ----------------------------------------------------------------------
+[debug] [2025-11-16T01:44:36.976Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\DELL\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-11-16T01:44:36.976Z] CLI Version:   14.25.0
+[debug] [2025-11-16T01:44:36.976Z] Platform:      win32
+[debug] [2025-11-16T01:44:36.976Z] Node Version:  v24.11.0
+[debug] [2025-11-16T01:44:36.976Z] Time:          Sat Nov 15 2025 17:44:36 GMT-0800 (Pacific Standard Time)
+[debug] [2025-11-16T01:44:36.976Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\DELL\Desktop\anjular-apps\anilsoftwae-technologies
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[info] i  If you want to create a project in a Google Cloud organization or folder, please use "firebase projects:create" instead, and return to this command when you've created the project. 
+[debug] [2025-11-16T01:44:46.939Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-16T01:44:46.939Z] > authorizing via signed-in user (anil.mikkili@gmail.com)
+[debug] [2025-11-16T01:44:58.787Z] Checked if tokens are valid: true, expires at: 1763260475048
+[debug] [2025-11-16T01:44:58.787Z] Checked if tokens are valid: true, expires at: 1763260475048
+[debug] [2025-11-16T01:44:58.790Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1/projects:checkProjectId [none]
+[debug] [2025-11-16T01:44:58.790Z] >>> [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"proposedId":"asttech-0505"}
+[debug] [2025-11-16T01:44:59.104Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1/projects:checkProjectId 200
+[debug] [2025-11-16T01:44:59.104Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"projectIdStatus":"PROJECT_ID_UNAVAILABLE","suggestedProjectId":"asttech-0505-c49a1"}
+[debug] [2025-11-16T01:45:21.769Z] Checked if tokens are valid: true, expires at: 1763260475048
+[debug] [2025-11-16T01:45:21.770Z] Checked if tokens are valid: true, expires at: 1763260475048
+[debug] [2025-11-16T01:45:21.771Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1/projects:checkProjectId [none]
+[debug] [2025-11-16T01:45:21.771Z] >>> [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"proposedId":"asttech-0505-c49a1"}
+[debug] [2025-11-16T01:45:22.022Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1/projects:checkProjectId 200
+[debug] [2025-11-16T01:45:22.022Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1/projects:checkProjectId {"projectIdStatus":"PROJECT_ID_AVAILABLE","suggestedProjectId":"asttech-0505-c49a1"}
+[debug] [2025-11-16T01:45:27.800Z] Checked if tokens are valid: true, expires at: 1763260475048
+[debug] [2025-11-16T01:45:27.800Z] Checked if tokens are valid: true, expires at: 1763260475048
+[debug] [2025-11-16T01:45:27.800Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects [none]
+[debug] [2025-11-16T01:45:27.800Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"projectId":"asttech-0505-c49a1","name":"asttech-0505-c49a1"}
+[debug] [2025-11-16T01:45:28.106Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects 200
+[debug] [2025-11-16T01:45:28.106Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects {"name":"operations/create_project.global.5936397644367966744"}
+[debug] [2025-11-16T01:45:28.109Z] Checked if tokens are valid: true, expires at: 1763260475048
+[debug] [2025-11-16T01:45:28.109Z] Checked if tokens are valid: true, expires at: 1763260475048
+[debug] [2025-11-16T01:45:28.110Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.5936397644367966744 [none]
+[debug] [2025-11-16T01:45:28.216Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.5936397644367966744 200
+[debug] [2025-11-16T01:45:28.216Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.5936397644367966744 {"name":"operations/create_project.global.5936397644367966744"}
+[debug] [2025-11-16T01:45:28.760Z] [Project Creation Poller] Retrying task index 0
+[debug] [2025-11-16T01:45:28.761Z] Checked if tokens are valid: true, expires at: 1763260475048
+[debug] [2025-11-16T01:45:28.761Z] Checked if tokens are valid: true, expires at: 1763260475048
+[debug] [2025-11-16T01:45:28.761Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.5936397644367966744 [none]
+[debug] [2025-11-16T01:45:28.878Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.5936397644367966744 200
+[debug] [2025-11-16T01:45:28.878Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.5936397644367966744 {"name":"operations/create_project.global.5936397644367966744"}
+[debug] [2025-11-16T01:45:29.881Z] [Project Creation Poller] Retrying task index 0
+[debug] [2025-11-16T01:45:29.883Z] Checked if tokens are valid: true, expires at: 1763260475048
+[debug] [2025-11-16T01:45:29.884Z] Checked if tokens are valid: true, expires at: 1763260475048
+[debug] [2025-11-16T01:45:29.884Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.5936397644367966744 [none]
+[debug] [2025-11-16T01:45:29.965Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.5936397644367966744 200
+[debug] [2025-11-16T01:45:29.965Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/operations/create_project.global.5936397644367966744 {"name":"operations/create_project.global.5936397644367966744","metadata":{"@type":"type.googleapis.com/google.cloudresourcemanager.v1.ProjectCreationStatus","gettable":true,"ready":true},"done":true,"response":{"@type":"type.googleapis.com/google.cloudresourcemanager.v1.Project","projectNumber":"969865357402","projectId":"asttech-0505-c49a1","lifecycleState":"ACTIVE","name":"asttech-0505-c49a1","createTime":"2025-11-16T01:45:28.914501Z"}}
+[debug] [2025-11-16T01:45:29.968Z] Checked if tokens are valid: true, expires at: 1763260475048
+[debug] [2025-11-16T01:45:29.968Z] Checked if tokens are valid: true, expires at: 1763260475048
+[debug] [2025-11-16T01:45:29.968Z] >>> [apiv2][query] POST https://firebase.googleapis.com/v1beta1/projects/asttech-0505-c49a1:addFirebase [none]
+[debug] [2025-11-16T01:45:30.536Z] <<< [apiv2][status] POST https://firebase.googleapis.com/v1beta1/projects/asttech-0505-c49a1:addFirebase 403
+[debug] [2025-11-16T01:45:30.536Z] <<< [apiv2][body] POST https://firebase.googleapis.com/v1beta1/projects/asttech-0505-c49a1:addFirebase {"error":{"code":403,"message":"The caller does not have permission","status":"PERMISSION_DENIED"}}
+[debug] [2025-11-16T01:45:30.537Z] Request to https://firebase.googleapis.com/v1beta1/projects/asttech-0505-c49a1:addFirebase had HTTP Error: 403, The caller does not have permission
+[debug] [2025-11-16T01:45:30.540Z] FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/asttech-0505-c49a1:addFirebase had HTTP Error: 403, The caller does not have permission
+    at responseToError (C:\Users\DELL\AppData\Roaming\npm\node_modules\firebase-tools\lib\responseToError.js:53:12)
+    at RetryOperation._fn (C:\Users\DELL\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:322:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[error] 
+[error] Error: Failed to add Firebase to Google Cloud Platform project. See firebase-debug.log for more info.
